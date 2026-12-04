@@ -1,7 +1,6 @@
 - 👋 Hi, I’m Aydincan @fathership
-- 👀 I’m a builder of products
-- 🌱 Still learning Swift & SwiftUI
-- 💞️ I’m looking to collaborate on iOS projects
+- 👀 I’m a designer of AI native systems and builder of products
+- 💞️ Founded https://ainable.studio
 - 📫 How to reach me ataberk[at]gmail
 - 🤖 Talk to my digital assistant at https://aydincanataberk.com for project inquiries
 
